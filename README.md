@@ -1,35 +1,59 @@
 # INVO Technologies
 
-**Building practical digital products for businesses and institutions.**
+**Building practical digital products for businesses, institutions and communities.**
 
-INVO Technologies is a Nigerian software venture focused on designing, building and operating useful digital products. The product portfolio spans cooperative finance, education technology, digital services and software tools.
+INVO Technologies is a Nigerian software venture focused on designing, building and operating useful digital products. Our work spans cooperative finance, education technology, digital services, AI-powered tools, creator platforms and community-focused technology.
 
 ## Product portfolio
 
-| Product | Focus | Repository / Website |
-| --- | --- | --- |
-| [COOPR8](https://coopr8.invoit.top/) | Cooperative finance management SaaS | [Backend](https://github.com/belloxii/coopr8back) · [Frontend](https://github.com/belloxii/coopr8front) |
-| [Invo Data](https://data.invoit.top/) | Airtime, data and supported bill payments | [Repository](https://github.com/belloxii/invodata) |
-| Invo School | School administration and computer-based testing | [Repository](https://github.com/belloxii/invoschool) |
-| [INVO website](https://invoit.top/) | Company information and product access | Website |
+The portfolio below distinguishes operational products from products under active development, prototypes and concepts.
 
-Other independent experiments and products are maintained in their own repositories, including WOWgAIm, ClassPilot AI, LearnFlow AI, VYRO and TrustReport.
+### Live products
+
+| Product | What it does | Links |
+| --- | --- | --- |
+| **[COOPR8](https://coopr8.invoit.top/)** | Multi-tenant cooperative finance SaaS for member administration, savings, shares, loans, repayments and payment workflows. | [Backend](https://github.com/belloxii/coopr8back) · [Frontend](https://github.com/belloxii/coopr8front) · [Website](https://coopr8.invoit.top/) |
+| **[Invo Data](https://data.invoit.top/)** | Digital services platform for airtime, mobile data and supported bill payments. | [Repository](https://github.com/belloxii/invodata) · [Website](https://data.invoit.top/) |
+
+### In development
+
+| Product | What it does | Repository |
+| --- | --- | --- |
+| **Invo School** | School administration and learning platform for administrators, teachers, students and parents, including academic workflows and computer-based testing. | [belloxii/invoschool](https://github.com/belloxii/invoschool) |
+| **[ClassPilot AI](https://github.com/belloxii/classpilot)** | AI-assisted workspace for planning, creating, promoting and managing masterclasses, workshops, webinars and learning events. | [GitHub](https://github.com/belloxii/classpilot) |
+| **[WOWgAIm](https://github.com/belloxii/wowgaim)** | Social gaming platform for creator-led timed trivia, interactive challenges, live sessions and player competitions. | [GitHub](https://github.com/belloxii/wowgaim) |
+| **[RAGUP](https://github.com/belloxii/ragup)** | Hands-on, learning-first Retrieval-Augmented Generation project for building searchable knowledge bases and grounded AI assistants from information sources. | [GitHub](https://github.com/belloxii/ragup) |
+| **SkillHub** | Knowledge-exchange ecosystem connecting learners, mentors and peers through learning, teaching, skill swaps and knowledge communities. | Project development |
+
+### Prototypes and concepts
+
+| Project | What it explores | Repository / Link |
+| --- | --- | --- |
+| **[TrustReport](https://github.com/belloxii/trustreport)** | Community incident reporting, verification workflows and location-aware public safety information. | [GitHub](https://github.com/belloxii/trustreport) |
+| **[LearnFlow AI](https://github.com/belloxii/LearnFlow-AI)** | Agentic learning marketplace experiment exploring AI-assisted learning journeys, provider discovery and coordinated payments. | [GitHub](https://github.com/belloxii/LearnFlow-AI) |
+| **[VYRO](https://github.com/belloxii/vyro)** | AI-powered social creativity concept for creating, discovering, remixing and sharing visual content. | [GitHub](https://github.com/belloxii/vyro) |
+
+### Other digital products
+
+| Product | Focus | Link |
+| --- | --- | --- |
+| **Wale Online** | Digital commerce and online services. | [Website](https://waleonline.com.ng/) |
 
 ## Engineering principles
 
-- Solve a clearly defined user or operational problem.
-- Prefer maintainable systems and documented interfaces.
-- Protect user data and keep secrets out of client applications and source control.
-- Treat payment and financial operations as server-authoritative workflows.
-- Distinguish released capabilities from prototypes and roadmap items.
+- Solve clearly defined user, business or operational problems.
+- Build maintainable systems with documented interfaces and workflows.
+- Protect user data and keep credentials and secrets out of client applications and source control.
+- Keep payment and financial operations server-authoritative and auditable.
+- Clearly distinguish released capabilities from prototypes, experiments and roadmap items.
 - Document setup, configuration, limitations and operational requirements.
 
 ## About this repository
 
-This repository is the company-level project index. Application source code and technical documentation live in each product's repository. It does not contain the implementation of the products listed above.
+This repository is the company-level website and product portfolio for INVO Technologies. Individual applications, source code and technical documentation are maintained in their respective repositories.
 
 ## Links
 
-- **Website:** https://invoit.top/
+- **Company website:** https://invoit.top/
 - **GitHub:** https://github.com/belloxii
-- **Founder and product engineering:** Ridwan Bello
+- **Founder:** Ridwan Bello
