@@ -40,6 +40,18 @@ The portfolio below distinguishes operational products from products under activ
 | --- | --- | --- |
 | **Wale Online** | Digital commerce and online services. | [Website](https://waleonline.com.ng/) |
 
+## Human-Centred Working Principles
+
+Our approach combines technical execution with the people skills needed to build solutions that fit real contexts:
+
+- **Empathy and active listening:** Understand users' experiences, organisational culture, constraints and goals before shaping a solution.
+- **Collaborative discovery:** Work with clients, users and stakeholders to clarify needs and define what success looks like.
+- **Clear communication:** Make requirements, product decisions, limitations and technical information understandable.
+- **Critical and analytical thinking:** Investigate root problems, assess trade-offs and make reasoned product decisions.
+- **Adaptability:** Tailor workflows and experiences to each organisation's way of working instead of forcing one-size-fits-all processes.
+- **Accountability:** Be transparent about scope, delivery status, limitations and responsibilities.
+- **Continuous improvement:** Learn from feedback, test assumptions and refine products over time.
+
 ## Engineering principles
 
 - Solve clearly defined user, business or operational problems.
