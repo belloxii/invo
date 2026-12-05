@@ -1,8 +1,8 @@
 # INVO Technologies
 
-**Building practical digital products for businesses, institutions and communities.**
+**Building human-centric digital solutions shaped around the DNA of the people and organisations we serve.**
 
-INVO Technologies is a Nigerian software venture focused on designing, building and operating useful digital products. Our work spans cooperative finance, education technology, digital services, AI-powered tools, creator platforms and community-focused technology.
+INVO Technologies (INVO Techs) is a Nigerian software venture that builds human-centric digital solutions tailored to the unique DNA, needs, workflows and ambitions of users and organisations. We believe technology should adapt to the people and organisations it serves, not force them into one-size-fits-all systems. Our work spans cooperative finance, education technology, digital services, AI-powered tools, creator platforms and community-focused technology.
 
 ## Product portfolio
 
