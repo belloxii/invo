@@ -14,6 +14,7 @@ The portfolio below distinguishes operational products from products under activ
 | --- | --- | --- |
 | **[COOPR8](https://coopr8.invoit.top/)** | Multi-tenant cooperative finance SaaS for member administration, savings, shares, loans, repayments and payment workflows. | [Backend](https://github.com/belloxii/coopr8back) · [Frontend](https://github.com/belloxii/coopr8front) · [Website](https://coopr8.invoit.top/) |
 | **[Invo Data](https://data.invoit.top/)** | Digital services platform for airtime, mobile data and supported bill payments. | [Repository](https://github.com/belloxii/invodata) · [Website](https://data.invoit.top/) |
+| **[INVO CBT](https://github.com/belloxii/invo-cbt)** | Desktop-deployed practice platform helping students prepare for JAMB and WAEC examinations through computer-based practice tests. | [GitHub](https://github.com/belloxii/invo-cbt) |
 
 ### In development
 
